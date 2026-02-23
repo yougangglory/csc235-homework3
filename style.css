@@ -1,0 +1,43 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+h1 {
+  margin-bottom: 20px;
+  margin-top: 20px;
+}
+p {
+  font-size: 14px;
+  margin-bottom: 5px;
+  text-align:center; 
+}
+svg {
+  background-color: #e0e1e0ed;
+  margin: 50px;
+  margin-bottom: 20px;
+}
+.axis-label {
+  font-size: 14px;
+  font-weight: bold;
+  font-family: sans-serif;
+}
+.slice-label {
+  font-size: 12px;
+  font-family: sans-serif;
+}
+.slice:hover {
+  opacity: 0.8;
+  cursor: pointer;
+}
+.pie-label {
+  font-family: sans-serif;
+  font-size: 10px;  
+  pointer-events: none;
+  fill: rgb(3, 0, 0);
+}
+footer {
+  font-family: sans-serif;
+  font-size: 16px;
+  text-align:center; 
+  margin-top: 40px;
+}
